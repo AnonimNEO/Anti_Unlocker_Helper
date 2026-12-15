@@ -24,7 +24,7 @@ import time
 # Работа с реестром
 import winreg
 
-auh_version = "0.7.0 Beta"
+auh_version = "0.7.1 Beta"
 
 DEBUG_MODE = False
 
@@ -175,7 +175,8 @@ def kill_bad_window(DEBUG_MODE=False):
                       "тригеры", "информация", "ошибка", "диспетчер", "задач", "описание", "process", "параметры",
                       "root", "guard", ".net", "unlocker", "system", "ultra", "unlcoker", "pirate", "helper",
                       "создатели", ":3", "[главное]", "анализ", "запретов", "восстановление", "ассоциаций",
-                      "очистка", "музыка", "выход", "erocs", "[main]", "recovery", "kit", "vortex"]
+                      "очистка", "музыка", "выход", "erocs", "[main]", "recovery", "kit", "vortex", "buny",
+                      "bunny", "password", "change"]
 
     windows = get_windows_titles(DEBUG_MODE)
 
