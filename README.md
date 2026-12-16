@@ -19,6 +19,7 @@
 	- [2) Заголовки окон](#title_window)
 - [Видео на эту тему](#video)
 - [Особые Благодарности](#thanks)
+- [Связь с нами](#contats)
 - [Рекомендации](#recomendation)
 
 <a name="nhelper"></a>
@@ -91,6 +92,10 @@ HKEY_LOCAL_MACHINE/SOFTWARE/Mozilla/EnableBlockSearch
 # Особые Благодаронсти
 
 **KOSMOS0ft** - за нахождение 2 и 3 уязвимости в NHelper, а также за нахождение 2 уязвимости в ReUnlocker.
+
+<a name="contats"></a>
+# Связь с нами
+Контыкты можете найти в [профиле.](https://github.com/AnonimNEO)
 
 <a name="recomendation"></a>
 # Рекомендация
