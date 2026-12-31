@@ -5,7 +5,7 @@
 # ПРИ РАСПРОСТРАНЕНИИ ПРОГРАММЫ ВЫ ОБЯЗАНЫ ПРЕДОСТАВИТЬ ВСЕ ТЕЖЕ ПРАВА ПОЛЬЗОВАТЕЛЮ ЧТО И МЫ ВАМ, А ТАКЖЕ ЛИЦЕНЗИЯ GPL v3
 # Прочитать полную версию лицензии вы можете по ссылке Фонда Свободного Программного Обеспечения - https://www.gnu.org/licenses/gpl-3.0.html
 # Или в файле COPYING.txt в архиве с установщиком
-# Copyleft 🄯 NEO Organization, Departament K 2026
+# Copyleft 🄯 NEO Organization, Departament K 2026 - 2027
 # Coded by AnonimNEO (Github)
 
 # Получение прав администратора
@@ -24,7 +24,7 @@ import time
 # Работа с реестром
 import winreg
 
-auh_version = "0.7.1 Beta"
+auh_version = "0.7.2 Beta"
 
 DEBUG_MODE = False
 
