@@ -6,7 +6,7 @@
 # Прочитать полную версию лицензии вы можете по ссылке Фонда Свободного Программного Обеспечения - https://www.gnu.org/licenses/gpl-3.0.html
 # Или в файле COPYING.txt в архиве с установщиком
 # Copyleft 🄯 NEO Organization, Departament K 2026 - 2027
-# Coded by AnonimNEO (Github)
+# Coded by AnonimNEO (Github or Codeberg)
 
 # Получение прав администратора
 from elevate import elevate
@@ -24,7 +24,7 @@ import time
 # Работа с реестром
 import winreg
 
-auh_version = "0.7.2 Beta"
+auh_version = "0.7.3 Beta"
 
 DEBUG_MODE = False
 
